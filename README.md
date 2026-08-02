@@ -1,0 +1,2 @@
+# Educore
+Educore management System
